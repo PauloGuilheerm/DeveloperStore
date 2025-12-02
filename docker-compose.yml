@@ -1,0 +1,36 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5285:80"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      DOTNET_ENVIRONMENT: "Docker"
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=developerstore;Username=dev;Password=dev"
+      Jwt__Issuer: "developerstore-api"
+      Jwt__Audience: "developerstore-clients"
+      Jwt__SecretKey: "docker-secret-key-32bytes-long-!!!!"
+      Jwt__ExpirationMinutes: "60"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: dev
+      POSTGRES_PASSWORD: dev
+      POSTGRES_DB: developerstore
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dev"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+

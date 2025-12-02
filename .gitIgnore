@@ -1,0 +1,170 @@
+########################
+# .NET / C# / ASP.NET  #
+########################
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+TestResults/
+[Tt]est[Rr]esults*/
+xunit-results.xml
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish
+*.Publish.xml
+**/publish/
+**/app.publish/
+publish/
+out/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+# Packages folder (caso ainda use restore antigo)
+packages/
+# Cache global
+.nuget/
+
+# dotnet tools
+.dotnet-tools/
+
+# Entity Framework / Migrations temporários
+**/Migrations/**/Snapshot*
+*.dbmdl
+
+# Local DB / SQLite / etc.
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+*.sqlite3
+
+# Configs sensíveis (se você gerar local)
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+########################
+# IDEs / Editores      #
+########################
+
+### Visual Studio
+.vs/
+.vscode/.history/
+
+# Rider / IntelliJ / ReSharper
+.idea/
+*.sln.iml
+.idea.DotSettings
+.ReSharper*/
+*_ReSharper*/
+*.DotSettings.user
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+########################
+# Sistemas Operacionais
+########################
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.idea_modules/
+
+# Linux
+*~
+.nfs*
+
+########################
+# Front-end (se existir)
+########################
+
+# Node / NPM / Yarn
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+*.log
+
+# Build front
+dist/
+build/
+
+########################
+# Ferramentas / Outros
+########################
+
+# Coverlet / cobertura
+coverage/
+.coverage
+.coverage.*
+coverage.cobertura.xml
+coverage.json
+lcov.info
+
+# Sonar / Análise estática
+.sonar/
+.scannerwork/
+
+# Docker
+.docker/
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Dumps / crash / profiling
+*.dmp
+*.prof
+*.sap
+*.stackdump
+
+# Certificados e chaves (caso você gere local)
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+
+########################
+# Git
+########################
+
+# Ignore local git config
+.gitconfig.local
